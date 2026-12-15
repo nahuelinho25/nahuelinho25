@@ -20,7 +20,7 @@ Actualmente busco mi **primera oportunidad en un equipo de tecnología** (pasant
 
 ### 🚀 Proyectos Destacados
 
-* **One Take** — Plataforma de e-commerce y lookbook desarrollada desde cero para una marca de streetwear con **React, TypeScript y Tailwind CSS**, desplegada en el edge con arquitectura serverless.
+* **[One Take](https://onetake.com.ar/)** — Plataforma de e-commerce y lookbook desarrollada desde cero para una marca de streetwear con **React, TypeScript y Tailwind CSS**, desplegada en el edge con arquitectura serverless.
 * **Sistema de Gestión de Comedor (UNLP)** — Aplicación web full-stack con panel administrativo, autenticación y roles, API REST en **Python (Flask + SQLAlchemy + PostgreSQL)** y portal en **Vue 3** con reportes, filtros y paginación.
 * **[Hockey Career Club (La Utopía)](https://hockey-manager-kids.vercel.app/)** — Videojuego web de simulación y gestión deportiva construido con **React, JavaScript y Tailwind CSS**, con motor probabilístico de partidos y estadísticas por temporada.
 * **[WekeTech — Agencia & Sitios a Medida](https://weketech.pages.dev/)** — Desarrollo integral y despliegue de sitios institucionales y comerciales (como [arquitecturamc.github.io](https://arquitecturamc.github.io)) y mantenimiento en WordPress.
@@ -30,6 +30,5 @@ Actualmente busco mi **primera oportunidad en un equipo de tecnología** (pasant
 ### 📫 Contacto
 
 * 🌐 **Portfolio:** [nahuel-portfolio.pages.dev](https://nahuel-portfolio.pages.dev)
-* 🚀 **Emprendimiento:** [weketech.pages.dev](https://weketech.pages.dev/)
 * 💼 **LinkedIn:** [linkedin.com/in/nahuel-condisciani-498186269](https://www.linkedin.com/in/nahuel-condisciani-498186269)
 * ✉️ **Email:** [nahuelcondisciani@gmail.com](mailto:nahuelcondisciani@gmail.com)
